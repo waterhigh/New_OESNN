@@ -1,0 +1,49 @@
+{
+  "groups": [
+    "main",
+    "seed_sweep",
+    "optical_ablation",
+    "temporal_ablation",
+    "cross_dataset",
+    "robustness",
+    "energy"
+  ],
+  "main_dataset": "pathmnist",
+  "cross_datasets": [
+    "bloodmnist",
+    "dermamnist",
+    "tissuemnist"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "hybrid": {
+    "epochs": 120,
+    "batch_size": 128,
+    "lr": 0.002,
+    "weight_decay": 0.0001,
+    "time_steps": 4,
+    "optics_augment_prob": 0.35
+  },
+  "resnet18": {
+    "epochs": 120,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "resnet50": {
+    "epochs": 120,
+    "batch_size": 96,
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "robustness": {
+    "batch_size": 128
+  },
+  "energy": {
+    "batch_size": 64,
+    "num_batches": 3
+  }
+}
